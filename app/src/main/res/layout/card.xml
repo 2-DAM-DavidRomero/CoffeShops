@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="500dp"
+    android:layout_margin="8dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="8dp">
+
+    <ImageView
+        android:id="@+id/imgCard"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/tituloCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="225dp"
+        android:text="Antico Caffè Greco"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:textColor="@color/grisText"/>
+
+    <RatingBar
+        android:id="@+id/ratingBarCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="-40dp"
+        android:layout_marginTop="260dp"
+        android:numStars="5"
+        android:stepSize="0.5"
+        android:scaleX="0.55"
+        android:scaleY="0.55"
+        android:progressTint="@color/morado"/>
+
+
+    <TextView
+        android:id="@+id/puntuacionCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0.0"
+        android:layout_marginTop="276dp"
+        android:layout_marginStart="250dp"
+        android:textColor="@color/grisText" />
+
+    <TextView
+        android:id="@+id/subtituloCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="350dp"
+        android:layout_marginStart="15dp"
+        android:text="St. Italy, Rome"
+        android:textSize="20sp"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/grisText"
+        android:layout_marginTop="400dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="430dp"
+        android:text="RESERVE"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:textColor="@color/morado"/>
+
+
+
+</androidx.cardview.widget.CardView>
